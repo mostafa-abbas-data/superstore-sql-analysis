@@ -79,8 +79,6 @@ The script ends with validation queries (remaining NULLs, ship date before order
 - 1,712 orders with a discount above 30% lost money, for a total loss of about 247,197.
 - Capping discounts at 30% could avoid up to that amount. This is a rough upper bound, since customers might buy less if discounts were lower.
 
-<!-- Add findings for the remaining questions here -->
-
 ## How to Run
 
 1. Import your CSV into MySQL as the table `superstore_orders_q1` (MySQL Workbench: *Table Data Import Wizard*).
@@ -96,4 +94,4 @@ The script ends with validation queries (remaining NULLs, ship date before order
 - Negative profit rows are real losses and were intentionally kept.
 
 ## Source
- The data comes from a publicly available Superstore sales dataset on [Kaggle](PUT-THE-DATASET-LINK-HERE). It is used here for educational and portfolio purposes only.
+ The data comes from the publicly available Superstore sales dataset (the Sample Superstore data used in many analysis tutorials), loaded here from `Superstore_Orders_q1.csv` in this repository. It is used for educational and portfolio purposes only.
